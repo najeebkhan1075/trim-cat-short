@@ -1,0 +1,1152 @@
+[
+ {
+  "word": "A",
+  "start": 0.0,
+  "end": 0.089
+ },
+ {
+  "word": "black",
+  "start": 0.129,
+  "end": 0.395
+ },
+ {
+  "word": "cat",
+  "start": 0.435,
+  "end": 0.612
+ },
+ {
+  "word": "sailed",
+  "start": 0.652,
+  "end": 0.963
+ },
+ {
+  "word": "around",
+  "start": 1.003,
+  "end": 1.314
+ },
+ {
+  "word": "Australia,",
+  "start": 1.354,
+  "end": 1.842
+ },
+ {
+  "word": "survived",
+  "start": 1.882,
+  "end": 2.281
+ },
+ {
+  "word": "a",
+  "start": 2.321,
+  "end": 2.41
+ },
+ {
+  "word": "shipwreck,",
+  "start": 2.45,
+  "end": 2.938
+ },
+ {
+  "word": "and",
+  "start": 2.978,
+  "end": 3.155
+ },
+ {
+  "word": "ended",
+  "start": 3.195,
+  "end": 3.461
+ },
+ {
+  "word": "up",
+  "start": 3.501,
+  "end": 3.634
+ },
+ {
+  "word": "with",
+  "start": 3.674,
+  "end": 3.896
+ },
+ {
+  "word": "his",
+  "start": 3.936,
+  "end": 4.114
+ },
+ {
+  "word": "own",
+  "start": 4.154,
+  "end": 4.331
+ },
+ {
+  "word": "statue.",
+  "start": 4.371,
+  "end": 4.726
+ },
+ {
+  "word": "His",
+  "start": 4.726,
+  "end": 4.897
+ },
+ {
+  "word": "name",
+  "start": 4.937,
+  "end": 5.151
+ },
+ {
+  "word": "was",
+  "start": 5.191,
+  "end": 5.362
+ },
+ {
+  "word": "Trim,",
+  "start": 5.402,
+  "end": 5.659
+ },
+ {
+  "word": "born",
+  "start": 5.699,
+  "end": 5.913
+ },
+ {
+  "word": "at",
+  "start": 5.953,
+  "end": 6.081
+ },
+ {
+  "word": "sea",
+  "start": 6.121,
+  "end": 6.292
+ },
+ {
+  "word": "in",
+  "start": 6.332,
+  "end": 6.46
+ },
+ {
+  "word": "seventeen",
+  "start": 6.5,
+  "end": 6.928
+ },
+ {
+  "word": "ninety-nine",
+  "start": 6.968,
+  "end": 7.481
+ },
+ {
+  "word": "aboard",
+  "start": 7.521,
+  "end": 7.821
+ },
+ {
+  "word": "HMS",
+  "start": 7.861,
+  "end": 8.032
+ },
+ {
+  "word": "Reliance,",
+  "start": 8.072,
+  "end": 8.5
+ },
+ {
+  "word": "sailing",
+  "start": 8.54,
+  "end": 8.882
+ },
+ {
+  "word": "toward",
+  "start": 8.922,
+  "end": 9.221
+ },
+ {
+  "word": "Botany",
+  "start": 9.261,
+  "end": 9.561
+ },
+ {
+  "word": "Bay.",
+  "start": 9.601,
+  "end": 9.815
+ },
+ {
+  "word": "As",
+  "start": 9.815,
+  "end": 9.934
+ },
+ {
+  "word": "a",
+  "start": 9.974,
+  "end": 10.053
+ },
+ {
+  "word": "kitten,",
+  "start": 10.093,
+  "end": 10.411
+ },
+ {
+  "word": "he",
+  "start": 10.451,
+  "end": 10.571
+ },
+ {
+  "word": "fell",
+  "start": 10.611,
+  "end": 10.809
+ },
+ {
+  "word": "overboard,",
+  "start": 10.849,
+  "end": 11.287
+ },
+ {
+  "word": "swam",
+  "start": 11.327,
+  "end": 11.525
+ },
+ {
+  "word": "back,",
+  "start": 11.565,
+  "end": 11.804
+ },
+ {
+  "word": "and",
+  "start": 11.844,
+  "end": 12.003
+ },
+ {
+  "word": "climbed",
+  "start": 12.043,
+  "end": 12.361
+ },
+ {
+  "word": "a",
+  "start": 12.401,
+  "end": 12.48
+ },
+ {
+  "word": "rope",
+  "start": 12.52,
+  "end": 12.719
+ },
+ {
+  "word": "like",
+  "start": 12.759,
+  "end": 12.958
+ },
+ {
+  "word": "a",
+  "start": 12.998,
+  "end": 13.077
+ },
+ {
+  "word": "tiny",
+  "start": 13.117,
+  "end": 13.316
+ },
+ {
+  "word": "sailor,",
+  "start": 13.356,
+  "end": 13.674
+ },
+ {
+  "word": "astonishing",
+  "start": 13.714,
+  "end": 14.191
+ },
+ {
+  "word": "Matthew",
+  "start": 14.231,
+  "end": 14.549
+ },
+ {
+  "word": "Flinders.",
+  "start": 14.589,
+  "end": 14.987
+ },
+ {
+  "word": "Flinders",
+  "start": 14.987,
+  "end": 15.305
+ },
+ {
+  "word": "named",
+  "start": 15.345,
+  "end": 15.558
+ },
+ {
+  "word": "him",
+  "start": 15.598,
+  "end": 15.739
+ },
+ {
+  "word": "after",
+  "start": 15.779,
+  "end": 15.992
+ },
+ {
+  "word": "a",
+  "start": 16.032,
+  "end": 16.103
+ },
+ {
+  "word": "faithful",
+  "start": 16.143,
+  "end": 16.461
+ },
+ {
+  "word": "butler",
+  "start": 16.501,
+  "end": 16.749
+ },
+ {
+  "word": "in",
+  "start": 16.789,
+  "end": 16.896
+ },
+ {
+  "word": "a",
+  "start": 16.936,
+  "end": 17.006
+ },
+ {
+  "word": "novel,",
+  "start": 17.046,
+  "end": 17.294
+ },
+ {
+  "word": "and",
+  "start": 17.334,
+  "end": 17.476
+ },
+ {
+  "word": "the",
+  "start": 17.516,
+  "end": 17.658
+ },
+ {
+  "word": "cat",
+  "start": 17.698,
+  "end": 17.839
+ },
+ {
+  "word": "with",
+  "start": 17.879,
+  "end": 18.056
+ },
+ {
+  "word": "white",
+  "start": 18.096,
+  "end": 18.309
+ },
+ {
+  "word": "paws",
+  "start": 18.349,
+  "end": 18.526
+ },
+ {
+  "word": "became",
+  "start": 18.566,
+  "end": 18.814
+ },
+ {
+  "word": "the",
+  "start": 18.854,
+  "end": 18.995
+ },
+ {
+  "word": "crew's",
+  "start": 19.035,
+  "end": 19.283
+ },
+ {
+  "word": "favourite.",
+  "start": 19.323,
+  "end": 19.713
+ },
+ {
+  "word": "In",
+  "start": 19.713,
+  "end": 19.852
+ },
+ {
+  "word": "eighteen",
+  "start": 19.892,
+  "end": 20.308
+ },
+ {
+  "word": "oh",
+  "start": 20.348,
+  "end": 20.487
+ },
+ {
+  "word": "one,",
+  "start": 20.527,
+  "end": 20.759
+ },
+ {
+  "word": "they",
+  "start": 20.799,
+  "end": 21.03
+ },
+ {
+  "word": "set",
+  "start": 21.07,
+  "end": 21.255
+ },
+ {
+  "word": "out",
+  "start": 21.295,
+  "end": 21.48
+ },
+ {
+  "word": "on",
+  "start": 21.52,
+  "end": 21.659
+ },
+ {
+  "word": "HMS",
+  "start": 21.699,
+  "end": 21.885
+ },
+ {
+  "word": "Investigator",
+  "start": 21.925,
+  "end": 22.526
+ },
+ {
+  "word": "to",
+  "start": 22.566,
+  "end": 22.705
+ },
+ {
+  "word": "chart",
+  "start": 22.745,
+  "end": 23.023
+ },
+ {
+  "word": "Australia's",
+  "start": 23.063,
+  "end": 23.619
+ },
+ {
+  "word": "unknown",
+  "start": 23.659,
+  "end": 24.029
+ },
+ {
+  "word": "coastline.",
+  "start": 24.069,
+  "end": 24.578
+ },
+ {
+  "word": "For",
+  "start": 24.578,
+  "end": 24.758
+ },
+ {
+  "word": "two",
+  "start": 24.798,
+  "end": 24.978
+ },
+ {
+  "word": "years,",
+  "start": 25.018,
+  "end": 25.334
+ },
+ {
+  "word": "Trim",
+  "start": 25.374,
+  "end": 25.599
+ },
+ {
+  "word": "patrolled",
+  "start": 25.639,
+  "end": 26.089
+ },
+ {
+  "word": "the",
+  "start": 26.129,
+  "end": 26.309
+ },
+ {
+  "word": "deck,",
+  "start": 26.349,
+  "end": 26.619
+ },
+ {
+  "word": "chased",
+  "start": 26.659,
+  "end": 26.974
+ },
+ {
+  "word": "rats,",
+  "start": 27.014,
+  "end": 27.285
+ },
+ {
+  "word": "and",
+  "start": 27.325,
+  "end": 27.505
+ },
+ {
+  "word": "batted",
+  "start": 27.545,
+  "end": 27.86
+ },
+ {
+  "word": "at",
+  "start": 27.9,
+  "end": 28.035
+ },
+ {
+  "word": "the",
+  "start": 28.075,
+  "end": 28.255
+ },
+ {
+  "word": "astronomer's",
+  "start": 28.295,
+  "end": 28.88
+ },
+ {
+  "word": "timepiece.",
+  "start": 28.92,
+  "end": 29.416
+ },
+ {
+  "word": "Together,",
+  "start": 29.416,
+  "end": 29.844
+ },
+ {
+  "word": "they",
+  "start": 29.884,
+  "end": 30.098
+ },
+ {
+  "word": "completed",
+  "start": 30.138,
+  "end": 30.567
+ },
+ {
+  "word": "the",
+  "start": 30.607,
+  "end": 30.778
+ },
+ {
+  "word": "first",
+  "start": 30.818,
+  "end": 31.075
+ },
+ {
+  "word": "circumnavigation",
+  "start": 31.115,
+  "end": 31.844
+ },
+ {
+  "word": "of",
+  "start": 31.884,
+  "end": 32.012
+ },
+ {
+  "word": "Australia,",
+  "start": 32.052,
+  "end": 32.523
+ },
+ {
+  "word": "helping",
+  "start": 32.563,
+  "end": 32.906
+ },
+ {
+  "word": "prove",
+  "start": 32.946,
+  "end": 33.203
+ },
+ {
+  "word": "it",
+  "start": 33.243,
+  "end": 33.372
+ },
+ {
+  "word": "was",
+  "start": 33.412,
+  "end": 33.583
+ },
+ {
+  "word": "one",
+  "start": 33.623,
+  "end": 33.794
+ },
+ {
+  "word": "vast",
+  "start": 33.834,
+  "end": 34.049
+ },
+ {
+  "word": "continent.",
+  "start": 34.089,
+  "end": 34.56
+ },
+ {
+  "word": "Luckily,",
+  "start": 34.56,
+  "end": 34.985
+ },
+ {
+  "word": "Trim",
+  "start": 35.025,
+  "end": 35.261
+ },
+ {
+  "word": "survived",
+  "start": 35.301,
+  "end": 35.727
+ },
+ {
+  "word": "when",
+  "start": 35.767,
+  "end": 36.003
+ },
+ {
+  "word": "HMS",
+  "start": 36.043,
+  "end": 36.232
+ },
+ {
+  "word": "Porpoise",
+  "start": 36.272,
+  "end": 36.697
+ },
+ {
+  "word": "wrecked",
+  "start": 36.737,
+  "end": 37.115
+ },
+ {
+  "word": "on",
+  "start": 37.155,
+  "end": 37.297
+ },
+ {
+  "word": "a",
+  "start": 37.337,
+  "end": 37.431
+ },
+ {
+  "word": "coral",
+  "start": 37.471,
+  "end": 37.755
+ },
+ {
+  "word": "reef",
+  "start": 37.795,
+  "end": 38.031
+ },
+ {
+  "word": "in",
+  "start": 38.071,
+  "end": 38.213
+ },
+ {
+  "word": "eighteen",
+  "start": 38.253,
+  "end": 38.678
+ },
+ {
+  "word": "oh",
+  "start": 38.718,
+  "end": 38.86
+ },
+ {
+  "word": "three.",
+  "start": 38.9,
+  "end": 39.23
+ },
+ {
+  "word": "Unluckily,",
+  "start": 39.23,
+  "end": 39.789
+ },
+ {
+  "word": "England",
+  "start": 39.829,
+  "end": 40.236
+ },
+ {
+  "word": "was",
+  "start": 40.276,
+  "end": 40.479
+ },
+ {
+  "word": "still",
+  "start": 40.519,
+  "end": 40.824
+ },
+ {
+  "word": "half",
+  "start": 40.864,
+  "end": 41.118
+ },
+ {
+  "word": "a",
+  "start": 41.158,
+  "end": 41.26
+ },
+ {
+  "word": "world",
+  "start": 41.3,
+  "end": 41.605
+ },
+ {
+  "word": "away.",
+  "start": 41.645,
+  "end": 41.95
+ },
+ {
+  "word": "Flinders",
+  "start": 41.95,
+  "end": 42.309
+ },
+ {
+  "word": "took",
+  "start": 42.349,
+  "end": 42.549
+ },
+ {
+  "word": "a",
+  "start": 42.589,
+  "end": 42.669
+ },
+ {
+  "word": "small,",
+  "start": 42.709,
+  "end": 42.989
+ },
+ {
+  "word": "leaking",
+  "start": 43.029,
+  "end": 43.348
+ },
+ {
+  "word": "schooner",
+  "start": 43.388,
+  "end": 43.748
+ },
+ {
+  "word": "toward",
+  "start": 43.788,
+  "end": 44.068
+ },
+ {
+  "word": "home,",
+  "start": 44.108,
+  "end": 44.348
+ },
+ {
+  "word": "and",
+  "start": 44.388,
+  "end": 44.547
+ },
+ {
+  "word": "Trim",
+  "start": 44.587,
+  "end": 44.787
+ },
+ {
+  "word": "chose",
+  "start": 44.827,
+  "end": 45.067
+ },
+ {
+  "word": "to",
+  "start": 45.107,
+  "end": 45.227
+ },
+ {
+  "word": "follow",
+  "start": 45.267,
+  "end": 45.547
+ },
+ {
+  "word": "his",
+  "start": 45.587,
+  "end": 45.747
+ },
+ {
+  "word": "captain.",
+  "start": 45.787,
+  "end": 46.146
+ },
+ {
+  "word": "Stopping",
+  "start": 46.146,
+  "end": 46.534
+ },
+ {
+  "word": "for",
+  "start": 46.574,
+  "end": 46.747
+ },
+ {
+  "word": "repairs",
+  "start": 46.787,
+  "end": 47.131
+ },
+ {
+  "word": "in",
+  "start": 47.171,
+  "end": 47.301
+ },
+ {
+  "word": "Mauritius,",
+  "start": 47.341,
+  "end": 47.815
+ },
+ {
+  "word": "Flinders",
+  "start": 47.855,
+  "end": 48.243
+ },
+ {
+  "word": "was",
+  "start": 48.283,
+  "end": 48.455
+ },
+ {
+  "word": "accused",
+  "start": 48.495,
+  "end": 48.84
+ },
+ {
+  "word": "of",
+  "start": 48.88,
+  "end": 49.01
+ },
+ {
+  "word": "spying",
+  "start": 49.05,
+  "end": 49.351
+ },
+ {
+  "word": "and",
+  "start": 49.391,
+  "end": 49.564
+ },
+ {
+  "word": "imprisoned",
+  "start": 49.604,
+  "end": 50.078
+ },
+ {
+  "word": "by",
+  "start": 50.118,
+  "end": 50.247
+ },
+ {
+  "word": "the",
+  "start": 50.287,
+  "end": 50.46
+ },
+ {
+  "word": "French.",
+  "start": 50.5,
+  "end": 50.844
+ },
+ {
+  "word": "Trim",
+  "start": 50.844,
+  "end": 51.042
+ },
+ {
+  "word": "shared",
+  "start": 51.082,
+  "end": 51.358
+ },
+ {
+  "word": "the",
+  "start": 51.398,
+  "end": 51.556
+ },
+ {
+  "word": "captivity,",
+  "start": 51.596,
+  "end": 52.029
+ },
+ {
+  "word": "slipping",
+  "start": 52.069,
+  "end": 52.424
+ },
+ {
+  "word": "past",
+  "start": 52.464,
+  "end": 52.662
+ },
+ {
+  "word": "the",
+  "start": 52.702,
+  "end": 52.86
+ },
+ {
+  "word": "sentinel",
+  "start": 52.9,
+  "end": 53.255
+ },
+ {
+  "word": "for",
+  "start": 53.295,
+  "end": 53.452
+ },
+ {
+  "word": "little",
+  "start": 53.492,
+  "end": 53.768
+ },
+ {
+  "word": "excursions,",
+  "start": 53.808,
+  "end": 54.282
+ },
+ {
+  "word": "until",
+  "start": 54.322,
+  "end": 54.558
+ },
+ {
+  "word": "he",
+  "start": 54.598,
+  "end": 54.717
+ },
+ {
+  "word": "vanished",
+  "start": 54.757,
+  "end": 55.112
+ },
+ {
+  "word": "in",
+  "start": 55.152,
+  "end": 55.27
+ },
+ {
+  "word": "eighteen",
+  "start": 55.31,
+  "end": 55.665
+ },
+ {
+  "word": "oh",
+  "start": 55.705,
+  "end": 55.823
+ },
+ {
+  "word": "four.",
+  "start": 55.863,
+  "end": 56.1
+ },
+ {
+  "word": "Flinders,",
+  "start": 56.1,
+  "end": 56.442
+ },
+ {
+  "word": "still",
+  "start": 56.482,
+  "end": 56.687
+ },
+ {
+  "word": "a",
+  "start": 56.727,
+  "end": 56.796
+ },
+ {
+  "word": "prisoner",
+  "start": 56.836,
+  "end": 57.143
+ },
+ {
+  "word": "years",
+  "start": 57.183,
+  "end": 57.388
+ },
+ {
+  "word": "later,",
+  "start": 57.428,
+  "end": 57.668
+ },
+ {
+  "word": "wrote",
+  "start": 57.708,
+  "end": 57.913
+ },
+ {
+  "word": "a",
+  "start": 57.953,
+  "end": 58.021
+ },
+ {
+  "word": "four-thousand-five-hundred-word",
+  "start": 58.061,
+  "end": 59.155
+ },
+ {
+  "word": "tribute",
+  "start": 59.195,
+  "end": 59.469
+ },
+ {
+  "word": "to",
+  "start": 59.509,
+  "end": 59.611
+ },
+ {
+  "word": "his",
+  "start": 59.651,
+  "end": 59.788
+ },
+ {
+  "word": "friend.",
+  "start": 59.828,
+  "end": 60.102
+ },
+ {
+  "word": "Think",
+  "start": 60.102,
+  "end": 60.351
+ },
+ {
+  "word": "of",
+  "start": 60.391,
+  "end": 60.515
+ },
+ {
+  "word": "a",
+  "start": 60.555,
+  "end": 60.639
+ },
+ {
+  "word": "ship's",
+  "start": 60.679,
+  "end": 60.969
+ },
+ {
+  "word": "compass,",
+  "start": 61.009,
+  "end": 61.383
+ },
+ {
+  "word": "always",
+  "start": 61.423,
+  "end": 61.714
+ },
+ {
+  "word": "pointing",
+  "start": 61.754,
+  "end": 62.128
+ },
+ {
+  "word": "north.",
+  "start": 62.168,
+  "end": 62.459
+ },
+ {
+  "word": "Trim",
+  "start": 62.459,
+  "end": 62.731
+ },
+ {
+  "word": "always",
+  "start": 62.771,
+  "end": 63.153
+ },
+ {
+  "word": "pointed",
+  "start": 63.193,
+  "end": 63.63
+ },
+ {
+  "word": "back",
+  "start": 63.67,
+  "end": 63.943
+ },
+ {
+  "word": "to",
+  "start": 63.983,
+  "end": 64.146
+ },
+ {
+  "word": "Flinders.",
+  "start": 64.186,
+  "end": 64.732
+ },
+ {
+  "word": "Today,",
+  "start": 64.732,
+  "end": 65.004
+ },
+ {
+  "word": "bronze",
+  "start": 65.044,
+  "end": 65.316
+ },
+ {
+  "word": "Trim",
+  "start": 65.356,
+  "end": 65.55
+ },
+ {
+  "word": "sits",
+  "start": 65.59,
+  "end": 65.784
+ },
+ {
+  "word": "behind",
+  "start": 65.824,
+  "end": 66.096
+ },
+ {
+  "word": "Flinders",
+  "start": 66.136,
+  "end": 66.485
+ },
+ {
+  "word": "at",
+  "start": 66.525,
+  "end": 66.641
+ },
+ {
+  "word": "Sydney's",
+  "start": 66.681,
+  "end": 67.031
+ },
+ {
+  "word": "Mitchell",
+  "start": 67.071,
+  "end": 67.42
+ },
+ {
+  "word": "Library,",
+  "start": 67.46,
+  "end": 67.81
+ },
+ {
+  "word": "still",
+  "start": 67.85,
+  "end": 68.083
+ },
+ {
+  "word": "watching",
+  "start": 68.123,
+  "end": 68.472
+ },
+ {
+  "word": "over",
+  "start": 68.512,
+  "end": 68.706
+ },
+ {
+  "word": "his",
+  "start": 68.746,
+  "end": 68.901
+ },
+ {
+  "word": "captain.",
+  "start": 68.941,
+  "end": 69.291
+ }
+]

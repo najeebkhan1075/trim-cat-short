@@ -1,0 +1,119 @@
+{
+ "full_duration": 69.290875,
+ "sentence_sum_raw": 73.661208,
+ "scale": 0.9406698163299195,
+ "sentences": [
+  {
+   "sentence": "A black cat sailed around Australia, survived a shipwreck, and ended up with his own statue.",
+   "start": 0.0,
+   "end": 4.726,
+   "duration": 4.726,
+   "words": 16
+  },
+  {
+   "sentence": "His name was Trim, born at sea in seventeen ninety-nine aboard HMS Reliance, sailing toward Botany Bay.",
+   "start": 4.726,
+   "end": 9.815,
+   "duration": 5.088,
+   "words": 17
+  },
+  {
+   "sentence": "As a kitten, he fell overboard, swam back, and climbed a rope like a tiny sailor, astonishing Matthew Flinders.",
+   "start": 9.815,
+   "end": 14.987,
+   "duration": 5.172,
+   "words": 19
+  },
+  {
+   "sentence": "Flinders named him after a faithful butler in a novel, and the cat with white paws became the crew's favourite.",
+   "start": 14.987,
+   "end": 19.713,
+   "duration": 4.726,
+   "words": 20
+  },
+  {
+   "sentence": "In eighteen oh one, they set out on HMS Investigator to chart Australia's unknown coastline.",
+   "start": 19.713,
+   "end": 24.578,
+   "duration": 4.865,
+   "words": 15
+  },
+  {
+   "sentence": "For two years, Trim patrolled the deck, chased rats, and batted at the astronomer's timepiece.",
+   "start": 24.578,
+   "end": 29.416,
+   "duration": 4.838,
+   "words": 15
+  },
+  {
+   "sentence": "Together, they completed the first circumnavigation of Australia, helping prove it was one vast continent.",
+   "start": 29.416,
+   "end": 34.56,
+   "duration": 5.144,
+   "words": 15
+  },
+  {
+   "sentence": "Luckily, Trim survived when HMS Porpoise wrecked on a coral reef in eighteen oh three.",
+   "start": 34.56,
+   "end": 39.23,
+   "duration": 4.67,
+   "words": 15
+  },
+  {
+   "sentence": "Unluckily, England was still half a world away.",
+   "start": 39.23,
+   "end": 41.95,
+   "duration": 2.719,
+   "words": 8
+  },
+  {
+   "sentence": "Flinders took a small, leaking schooner toward home, and Trim chose to follow his captain.",
+   "start": 41.95,
+   "end": 46.146,
+   "duration": 4.197,
+   "words": 15
+  },
+  {
+   "sentence": "Stopping for repairs in Mauritius, Flinders was accused of spying and imprisoned by the French.",
+   "start": 46.146,
+   "end": 50.844,
+   "duration": 4.698,
+   "words": 15
+  },
+  {
+   "sentence": "Trim shared the captivity, slipping past the sentinel for little excursions, until he vanished in eighteen oh four.",
+   "start": 50.844,
+   "end": 56.1,
+   "duration": 5.256,
+   "words": 18
+  },
+  {
+   "sentence": "Flinders, still a prisoner years later, wrote a four-thousand-five-hundred-word tribute to his friend.",
+   "start": 56.1,
+   "end": 60.102,
+   "duration": 4.001,
+   "words": 13
+  },
+  {
+   "sentence": "Think of a ship's compass, always pointing north.",
+   "start": 60.102,
+   "end": 62.459,
+   "duration": 2.357,
+   "words": 8
+  },
+  {
+   "sentence": "Trim always pointed back to Flinders.",
+   "start": 62.459,
+   "end": 64.732,
+   "duration": 2.273,
+   "words": 6
+  },
+  {
+   "sentence": "Today, bronze Trim sits behind Flinders at Sydney's Mitchell Library, still watching over his captain.",
+   "start": 64.732,
+   "end": 69.291,
+   "duration": 4.559,
+   "words": 15
+  }
+ ]
+}

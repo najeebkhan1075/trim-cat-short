@@ -1,0 +1,15 @@
+{
+ "duration_s": 69.291,
+ "flash": [142, 146],
+ "fps": 30,
+ "note": "1 hook deck Trim, 2 Reliance kitten, 3 overboard rope, 4 named favourite, 5 Investigator chart, 6 rats timepiece, 7 circumnavigation Australia, 8 Porpoise reef, 9 leaking schooner, 10 Mauritius prison, 11 sentinel vanish, 12 tribute writing, 13 compass, 14 library statue golden",
+ "shots": [
+  {"id": 1, "a": 0, "b": 142}, {"id": 2, "a": 142, "b": 294},
+  {"id": 3, "a": 294, "b": 450}, {"id": 4, "a": 450, "b": 591},
+  {"id": 5, "a": 591, "b": 737}, {"id": 6, "a": 737, "b": 882},
+  {"id": 7, "a": 882, "b": 1037}, {"id": 8, "a": 1037, "b": 1259},
+  {"id": 9, "a": 1259, "b": 1384}, {"id": 10, "a": 1384, "b": 1525},
+  {"id": 11, "a": 1525, "b": 1683}, {"id": 12, "a": 1683, "b": 1803},
+  {"id": 13, "a": 1803, "b": 1942}, {"id": 14, "a": 1942, "b": 2079}
+ ]
+}
